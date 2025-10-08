@@ -91,6 +91,15 @@ export function RoutingComponent() {
           <Route path="/about" element={<About />} />
         </Routes>
       </BrowserRouter>
+      //like below we can create routes wherever it is needed
+      <BrowserRouter>
+        <Link to="/home">Home </Link>
+        <Link to="/about">about </Link>
+        <Routes>
+          <Route path="/home" element={<Home />} />
+          <Route path="/about" element={<About />} />
+        </Routes>
+      </BrowserRouter>
     </div>
   );
 }
